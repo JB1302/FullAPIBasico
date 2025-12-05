@@ -1,0 +1,13 @@
+nav{
+  align-items: center;
+}
+
+main{
+  padding: 5rem;
+  max-width: 800px;
+  justify-content: center;
+}
+
+li:empty{
+  display: none;
+}
